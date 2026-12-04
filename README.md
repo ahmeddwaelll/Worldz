@@ -2,6 +2,8 @@
 
 A small desktop social media app built with **Java**, **JavaFX** and **MySQL**.
 
+📄 **Project report:** [Report.pdf](Report.pdf)
+
 ## Features
 
 - **Register / Login**: sign up with email, password, username, phone number, gender, birthday and an optional bio.
@@ -124,6 +126,7 @@ Deleting a user also deletes their posts, and deleting a post deletes its commen
 │   ├── db.properties.example   # template, committed
 │   └── db.properties           # your credentials, git-ignored
 ├── schema.sql                  # database schema
+├── Report.pdf                  # project report
 ├── pom.xml
 └── src/main/
     ├── java/com/example/finallproject/
